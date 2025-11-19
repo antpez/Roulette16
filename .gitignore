@@ -1,0 +1,13 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build artifacts
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+
+# Other
+*.userprefs

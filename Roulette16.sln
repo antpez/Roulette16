@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Roulette16", "Roulette16\Roulette16.csproj", "{73DAA13B-68DA-471F-BFFB-2DD2207E62EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{73DAA13B-68DA-471F-BFFB-2DD2207E62EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73DAA13B-68DA-471F-BFFB-2DD2207E62EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73DAA13B-68DA-471F-BFFB-2DD2207E62EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73DAA13B-68DA-471F-BFFB-2DD2207E62EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {69587EE0-DB73-4EF4-BE05-5A7E5A5749F4}
+	EndGlobalSection
+EndGlobal
